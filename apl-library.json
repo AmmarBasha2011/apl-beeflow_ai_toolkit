@@ -1,0 +1,20 @@
+{
+  "name": "beeflow_ai_toolkit",
+  "package": "beeflow-ai-toolkit",
+  "version": "1.0.0",
+  "title": "مكتبة beeflow_ai_toolkit — مكتبة beeflow_ai للغة APL للغة APL",
+  "description": "مكتبة beeflow_ai للغة APL. كلمات عربية للغة APL تلف حزمة beeflow_ai.",
+  "entry": "beeflow_ai_toolkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beeflow-ai-toolkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "beeflow_ai_toolkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-beeflow_ai_toolkit"
+}
