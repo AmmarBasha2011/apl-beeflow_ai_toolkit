@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة beeflow_ai_toolkit للغة APL
 
 مكتبة beeflow_ai للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `beeflow_ai`.
